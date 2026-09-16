@@ -16,44 +16,49 @@ let package = Package(
 		.library(
 			name: "TeamViewerSDK",
 			targets: ["TVARMarking", "TVOneViewComponents", "TVOneViewComponentsInterface",
-					  "TVTranslations", "TeamViewerSDK", "UnifiedUI", "SwiftUIExt"]
+					  "TVTranslations", "TeamViewerSDK", "UnifiedUI", "SwiftUIExt", "TVLottie"]
 		)
 	],
 	targets: [
 		.binaryTarget(
 			name: "TVARMarking",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/TVARMarking.xcframework.zip",
-			checksum: "1aa4578d028fd328b0e3ccf94fb3e38be362c38f7a75104e2ef13780af8b6906"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TVARMarking.xcframework.zip",
+			checksum: "2c33f07adac9070c9e9b7a73c1c80177695fbba2dc24b26961d1711a5527e724"
 		),
 		.binaryTarget(
 			name: "TVOneViewComponents",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/TVOneViewComponents.xcframework.zip",
-			checksum: "32fa0b62e698a8f595e73f65a6f90a88fd2c084c2206f747fe520a2d2c9cfccc"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TVOneViewComponents.xcframework.zip",
+			checksum: "f679735a22f702e2c9fc29477e6f989beaa896489c75da0fc70cf9b8a04df62e"
 		),
 		.binaryTarget(
 			name: "TVOneViewComponentsInterface",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/TVOneViewComponentsInterface.xcframework.zip",
-			checksum: "6f1fd5cd21fa5662007002ab1241d855ee95d4c7aa6baedb1e39a05480c880f5"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TVOneViewComponentsInterface.xcframework.zip",
+			checksum: "d05b28beab5d96ff42358a8305fa0476e182988744d37b36c99ff192db9bf95a"
 		),
 		.binaryTarget(
 			name: "TVTranslations",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/TVTranslations.xcframework.zip",
-			checksum: "d20376d0c471407517f2a4d21dba64b1fe718b716fdfc63b6f3f6206326f2158"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TVTranslations.xcframework.zip",
+			checksum: "01e64779901186b668bdf893827f958abbca32da8c2c5d9e67b5a6324bc12c48"
 		),
 		.binaryTarget(
 			name: "TeamViewerSDK",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/TeamViewerSDK.xcframework.zip",
-			checksum: "218b78d9107afd38b89ea4147c1eba2bf16e899da1b08ad584fe3c9d021b98c5"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TeamViewerSDK.xcframework.zip",
+			checksum: "d0104a5fc7e9570a1f94d76d910412ebe1585fe506a53f2c4b479b529cde0f03"
 		),
 		.binaryTarget(
 			name: "UnifiedUI",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/UnifiedUI.xcframework.zip",
-			checksum: "903737ce9abd09fa82f732d6c1d49758b948a8782e0eb3591462e83220f5aa6b"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/UnifiedUI.xcframework.zip",
+			checksum: "69cb4a2e0b2f48c57d36c72a4783f0e2a855bb2b18c60ebbe5ae6d7fbfbbfc9b"
 		),
 		.binaryTarget(
 			name: "SwiftUIExt",
-			url: "https://download.teamviewer.com/teamviewersdk/ios/15.66.6/SwiftUIExt.xcframework.zip",
-			checksum: "b3fe99c143f4671388374cdf2b0ad80a31365b6e7a306a7a5d01cb3e17d4a134"
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/SwiftUIExt.xcframework.zip",
+			checksum: "b56b111bfea5f632bf5a8d20e9ea9edfa955b5204bbf675976d461f4e602b6dd"
+		),
+		.binaryTarget(
+			name: "TVLottie",
+			url: "https://download.teamviewer.com/teamviewersdk/ios/15.81.5/TVLottie.xcframework.zip",
+			checksum: "4ca9de462464a19c8f0dbc6450511f1103503e56d5ea0b0ca1301bc1c80ce656"
 		)
 	]
 )
